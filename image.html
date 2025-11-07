@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ImageTags</title>
+  </head>
+  <body>
+    <img
+      src="https://images.pexels.com/photos/33771131/pexels-photo-33771131.jpeg"
+      width="400px"
+      alt="Chai Aur Code"
+    />
+    <img src="./hallowi.jpg" width="400px" alt="Hallowin" />
+    <!-- picture tags and its usage -->
+    <picture>
+      <source media="(min-width: 650px)" srcset="./hallowin.jpg" />
+      <img src="./hallowin.jpg" width="400px" alt="Hallowin" />
+    </picture>
+
+    <!-- an image map generator -->
+
+    <img src="hallowin.jpg" usemap="#image-map" />
+
+    <map name="image-map">
+      <area
+        onclick="rhand()"
+        target=""
+        alt=""
+        title=""
+        href=""
+        coords="1698,3216,2327,3513"
+        shape="rect"
+      />
+      <area
+        onclick="lhand()"
+        target=""
+        alt=""
+        title=""
+        href=""
+        coords="413,1316,750,1838"
+        shape="rect"
+      />
+      <area
+        onclick="face()"
+        target=""
+        alt=""
+        title=""
+        href=""
+        coords="1379,1818,1934,2528"
+        shape="rect"
+      />
+    </map>
+    <script>
+      function rhand() {
+        alert("Right Hand");
+      }
+      function lhand() {
+        alert("Left Hand");
+      }
+      function face() {
+        alert("Skull Face");
+      }
+    </script>
+  </body>
+</html>
